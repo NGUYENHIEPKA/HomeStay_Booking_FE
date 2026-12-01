@@ -1,0 +1,4 @@
+/* globals.css - chỉ giữ reset tối thiểu, style chính từ /assets/css/style.css */
+*, *::before, *::after {
+  box-sizing: border-box;
+}

@@ -1,0 +1,74 @@
+/* Trang dịp lễ 20-24/11 - hợp tông tối + vàng đồng của trang. Điểm nhấn duy nhất: dải 4 đêm 20-23/11 với số ngày lớn. */
+.ud-wrap{max-width:860px;margin:0 auto;padding:0 12px 8px;color:#e9e4dc;font-size:16px;line-height:1.6}
+.ud-wrap a{color:var(--maincolor,#CEAE88)}
+.ud-wrap h2{margin:0 0 8px;color:#f3efe8;font-size:21px;font-weight:700;line-height:1.3}
+.ud-wrap p{margin:0 0 12px;max-width:68ch}
+.ud-h1{margin:6px 0 14px;color:#f3efe8;font-size:30px;font-weight:700;line-height:1.22;text-wrap:balance}
+.ud-ended{padding:10px 14px;border-radius:10px;background:rgba(236,45,63,.12);border:1px solid rgba(236,45,63,.4)}
+.ud-ended[hidden]{display:none}
+.ud-hero{margin:0 0 14px;border-radius:14px;overflow:hidden;background:#15181c}
+.ud-hero img{display:block;width:100%;height:auto;aspect-ratio:16/8;object-fit:cover;object-position:50% 40%}
+.ud-lead{font-size:17px;color:#e9e4dc}
+.ud-wrap section{margin:0 0 30px}
+
+/* Bảng giá dịp lễ: số lấy từ meta.json (trường gia, đối chiếu Z1 lúc build). Hai bảng cạnh nhau trên máy tính, chồng lên nhau trên điện thoại. */
+.ud-price{padding:16px 18px;border-radius:14px;background:rgba(206,174,136,.10);border:1px solid rgba(206,174,136,.45)}
+.ud-prices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;margin:4px 0 12px;align-items:start}
+.ud-wrap .ud-table{width:100%;margin:0;border-collapse:collapse;font-variant-numeric:tabular-nums;background:none}
+.ud-table caption{caption-side:top;padding:0 0 6px;color:#f3efe8;font-size:16px;font-weight:700;text-align:left}
+.ud-wrap .ud-table th,.ud-wrap .ud-table td{padding:7px 0;border:0;border-bottom:1px solid rgba(206,174,136,.22);color:#e9e4dc;font-weight:400;text-align:left;vertical-align:baseline}
+.ud-wrap .ud-table thead th{padding-top:0;color:#bdb6aa;font-size:13px}
+.ud-wrap .ud-table thead th:last-child,.ud-wrap .ud-table td{padding-left:12px;text-align:right;white-space:nowrap}
+.ud-wrap .ud-table td{color:var(--maincolor,#CEAE88);font-weight:700}
+.ud-price-note{color:#bdb6aa;font-size:14px;margin:0!important}
+
+/* Dải 4 đêm: một trình tự ngày thật, mỗi ô mở /dat-phong đúng đêm đó */
+.ud-sub{color:#bdb6aa;font-size:15px}
+.ud-days{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.ud-days a{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"d m" "w w" "n n";align-items:baseline;column-gap:2px;height:100%;
+  padding:12px 14px 14px;border-radius:12px;background:#15181c;border:1px solid rgba(206,174,136,.3);color:#e9e4dc;text-decoration:none!important}
+.ud-d{grid-area:d;color:var(--maincolor,#CEAE88);font-size:46px;font-weight:700;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.ud-m{grid-area:m;color:#bdb6aa;font-size:18px;font-weight:600}
+.ud-w{grid-area:w;margin-top:8px;color:#f3efe8;font-weight:700}
+.ud-n{grid-area:n;margin-top:2px;color:#cfc9bf;font-size:14px;line-height:1.45}
+.ud-peak a{background:var(--maincolor,#CEAE88);border-color:var(--maincolor,#CEAE88)}
+.ud-peak .ud-d,.ud-peak .ud-w{color:#1b1b1b}
+.ud-peak .ud-m,.ud-peak .ud-n{color:#3a3128}
+.ud-days a:hover{border-color:var(--maincolor,#CEAE88)}
+.ud-days a:focus-visible,.ud-btn:focus-visible,.ud-kind:focus-visible{outline:2px solid #f3efe8;outline-offset:2px}
+
+.ud-actions{display:flex;flex-wrap:wrap;gap:10px}
+.ud-wrap a.ud-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:10px;
+  background:var(--maincolor,#CEAE88);color:#1b1b1b;font-weight:700;text-decoration:none!important}
+.ud-wrap a.ud-btn-alt{background:transparent;color:var(--maincolor,#CEAE88);border:1px solid var(--maincolor,#CEAE88)}
+
+/* Kiểu chỗ ở cho nhóm, đoàn: ảnh thật của trang, không ghi giá */
+.ud-kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:4px 0 12px}
+.ud-wrap a.ud-kind{display:flex;flex-direction:column;gap:2px;padding:0 0 12px;border-radius:12px;overflow:hidden;background:#15181c;
+  border:1px solid rgba(206,174,136,.25);color:#e9e4dc;text-decoration:none!important}
+.ud-kind img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;margin-bottom:8px}
+.ud-kind b{padding:0 12px;color:var(--maincolor,#CEAE88)}
+.ud-kind span{padding:0 12px;color:#cfc9bf;font-size:14px;line-height:1.45}
+.ud-more{font-size:15px;color:#cfc9bf}
+
+/* Săn mây: thẻ dẫn sang bài mới */
+.ud-wrap a.ud-post{display:grid;grid-template-columns:200px 1fr;gap:14px;align-items:center;padding:10px;border-radius:12px;background:#15181c;
+  border:1px solid rgba(206,174,136,.3);color:#e9e4dc;text-decoration:none!important}
+.ud-post img{display:block;width:100%;height:auto;border-radius:8px;aspect-ratio:900/708;object-fit:cover}
+.ud-post b{display:block;color:#f3efe8;font-size:17px;line-height:1.35;margin-bottom:4px}
+.ud-post span{color:var(--maincolor,#CEAE88);font-size:15px;text-decoration:underline}
+.ud-contact{padding-top:16px;border-top:1px solid rgba(206,174,136,.25)}
+
+@media (max-width:767px){
+  .ud-h1{font-size:24px}
+  .ud-hero img{aspect-ratio:4/3}
+  .ud-prices{grid-template-columns:1fr}
+  .ud-price{padding:14px}
+  .ud-days{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ud-d{font-size:40px}
+  .ud-actions .ud-btn{flex:1 1 100%}
+  .ud-kinds{grid-template-columns:1fr}
+  .ud-kind img{aspect-ratio:16/9}
+  .ud-wrap a.ud-post{grid-template-columns:110px 1fr}
+}
+@media (prefers-reduced-motion:no-preference){.ud-days a,.ud-kind{transition:border-color .15s}}

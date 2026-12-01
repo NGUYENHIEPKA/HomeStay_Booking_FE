@@ -1,0 +1,65 @@
+        <div class="title-main"><span>Đặt phòng</span></div>
+<div class="content-main dp-wrap" id="dat-phong">
+  <div class="dp-hero">
+    <img src="/thumbs/1920x1100x1/upload/photo/djifly202211170716062511668650455430photo-24370.jpg" alt="Biển mây nhìn từ trên cao tại Trên Tầng Mây, Bảo Lộc" width="1920" height="1100" fetchpriority="high">
+    <div class="dp-hero-text">
+      <p class="dp-hero-title">Đặt phòng trực tiếp tại Trên Tầng Mây</p>
+      <p class="dp-lead">Chọn ngày để xem <b>còn bao nhiêu chỗ ở trống</b>, chọn chỗ bạn thích rồi gửi yêu cầu. Anh Khiêm sẽ gọi hoặc nhắn Zalo để xác nhận và <b>báo giá chính xác</b> (ngày thường, cuối tuần và ngày lễ giá khác nhau).</p>
+    </div>
+  </div>
+
+  <section class="dp-step" aria-labelledby="dp-s1">
+    <h2 class="dp-step-h" id="dp-s1"><span class="dp-num" aria-hidden="true">1</span>Chọn ngày và số khách</h2>
+    <form class="dp-search" id="dp-search" novalidate>
+      <label>Ngày nhận phòng<input type="date" id="dp-in" name="check_in" required></label>
+      <label>Ngày trả phòng<input type="date" id="dp-out" name="check_out" required></label>
+      <label>Số khách<select id="dp-guests" name="guests"></select></label>
+      <button type="submit" class="dp-btn" id="dp-check">Xem phòng trống</button>
+    </form>
+  </section>
+
+  <section class="dp-step" aria-labelledby="dp-s2">
+    <h2 class="dp-step-h" id="dp-s2"><span class="dp-num" aria-hidden="true">2</span>Chọn chỗ ở còn trống</h2>
+    <div class="dp-result" id="dp-result" aria-live="polite">
+      <noscript><p class="dp-msg dp-warn">Trình duyệt đang tắt JavaScript. Bạn nhắn Zalo <a href="https://zalo.me/0862666551">0862 666 551</a> để đặt phòng nhé.</p></noscript>
+    </div>
+  </section>
+
+  <form class="dp-form dp-step" id="dp-form" novalidate hidden>
+    <h3 class="dp-step-h"><span class="dp-num" aria-hidden="true">3</span>Thông tin đặt phòng</h3>
+    <p class="dp-picked" id="dp-picked"></p>
+    <input type="text" name="website" value="" tabindex="-1" autocomplete="off" class="dp-hp" aria-hidden="true">
+    <label>Họ tên<input type="text" id="dp-name" name="fullname" autocomplete="name" required maxlength="100"></label>
+    <label>Số điện thoại / Zalo<input type="tel" id="dp-phone" name="phone" autocomplete="tel" inputmode="tel" required maxlength="30"></label>
+    <label>Ghi chú (giờ đến, trẻ em, BBQ, lều...)<textarea id="dp-note" name="note" rows="3" maxlength="1000"></textarea></label>
+    <p class="dp-price">Giá: <b>Anh Khiêm báo giá chính xác qua Zalo</b> sau khi nhận yêu cầu.</p>
+    <button type="submit" class="dp-btn" id="dp-send">Gửi yêu cầu đặt phòng</button>
+    <p class="dp-small">Yêu cầu chưa phải xác nhận đặt phòng. Phòng chỉ được giữ khi Trên Tầng Mây xác nhận qua Zalo/điện thoại.</p>
+  </form>
+
+  <div class="dp-done" id="dp-done" hidden></div>
+
+  <section class="dp-types" aria-labelledby="dp-types-h">
+    <h2 class="dp-types-h" id="dp-types-h">Các kiểu chỗ ở</h2>
+    <p class="dp-types-lead">Gói nào cũng gồm chỗ ở, set BBQ, ăn sáng và cafe sáng săn mây.</p>
+    <div class="dp-types-grid">
+      <a class="dp-type" href="/khong-gian-phong-nha-go">
+        <img src="/thumbs/480x360x1/upload/product/z6091132682551583ca6e7ae18999a3a35930a9d2a9943-9826.jpg" alt="Nhìn ra đồi từ cửa phòng nhà gỗ" width="480" height="360" loading="lazy">
+        <span class="dp-type-name">Phòng nhà gỗ trên cây</span>
+        <span class="dp-type-note">Phòng bằng gỗ, dựng trên cây.</span>
+      </a>
+      <a class="dp-type" href="/khong-gian-homestay">
+        <img src="/thumbs/480x360x1/upload/product/fbimg1698647495498-1189.jpg" alt="Phòng ngủ trong bungalow mái chữ A" width="480" height="360" loading="lazy">
+        <span class="dp-type-name">Bungalow</span>
+        <span class="dp-type-note">Nhà một tầng, có gói cho nhóm 4-5 người và 6-8 người.</span>
+      </a>
+      <a class="dp-type" href="/khong-gian-camping">
+        <img src="/thumbs/480x360x1/upload/product/20230721201545-4800.jpg" alt="Tiệc BBQ buổi tối bên các lều mái chữ A" width="480" height="360" loading="lazy">
+        <span class="dp-type-name">Phòng đơn / Camping</span>
+        <span class="dp-type-note">Cắm trại giữa thiên nhiên, kèm set BBQ.</span>
+      </a>
+    </div>
+  </section>
+
+  <p class="dp-zalo">Cần hỏi nhanh? Nhắn Zalo <a href="https://zalo.me/0862666551" target="_blank" rel="noopener">0862 666 551</a> hoặc gọi <a href="tel:0862666551">0862 666 551</a>.</p>
+</div>

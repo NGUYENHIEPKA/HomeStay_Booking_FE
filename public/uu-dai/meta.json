@@ -1,0 +1,33 @@
+{
+  "_ghichu": "Trang dịp lễ 20–24/11 + băng rôn trang chủ, dựng bằng tools/build-uu-dai.mjs. Anh Khiêm chốt 13/11: giá 20–24/11 tính như cuối tuần (giá đêm thứ Bảy), không có ưu đãi hay giảm giá riêng. GIÁ CHỈ SỬA Ở TRƯỜNG gia (chép từ ~/congty/ke-hoach/gia-le-20-24-11.md, nguồn Z1_DEV/z2/legacy/prices.mjs). Lúc build, nếu có file prices.mjs của Z1 thì đối chiếu từng dòng bằng baseRate(phong, cuối tuần, số khách); lệch là build dừng. Đường dẫn (slug) giữ hay đổi là anh Khiêm quyết. Băng rôn tự ẩn sau ngày ketThuc.",
+  "gia": {
+    "phong": [
+      { "ten": "Nhà gỗ", "ma": "WOOD", "khach": [2], "gia": 800000 },
+      { "ten": "Nhà trên cây", "ma": "TREEHOUSE", "khach": [2], "gia": 800000 },
+      { "ten": "Phòng View, 2 người", "ma": "VIEW", "khach": [2], "gia": 900000 },
+      { "ten": "Phòng View, từ 3 người", "ma": "VIEW", "khach": [3], "gia": 800000 },
+      { "ten": "Phòng Đơn, 1–2 người", "ma": "SINGLE", "khach": [1, 2], "gia": 1000000 },
+      { "ten": "Phòng Đơn, 3 người", "ma": "SINGLE", "khach": [3], "gia": 900000 },
+      { "ten": "Lều cắm trại", "ma": "TENT", "khach": [2], "gia": 700000 }
+    ],
+    "bungalow": [
+      { "ten": "2 khách", "ma": "BUNGALOW", "khach": [2], "gia": 1000000 },
+      { "ten": "3–5 khách", "ma": "BUNGALOW", "khach": [3, 4, 5], "gia": 900000 },
+      { "ten": "6–10 khách", "ma": "BUNGALOW", "khach": [6, 7, 8, 9, 10], "gia": 800000 }
+    ],
+    "coc": 500000,
+    "tre": { "mienPhiDuoi": 5, "phuThuDen": 11, "phuThu": 200000, "nuaGiaDen": 14 }
+  },
+  "slug": "uu-dai-20-11",
+  "batDau": "2026-11-20",
+  "ketThuc": "2026-11-24",
+  "datePublished": "2026-11-13",
+  "title": "Dịp lễ 20–24/11 ở Bảo Lộc: giá, chỗ ở cho nhóm, săn mây | Trên Tầng Mây",
+  "h1": "Dịp lễ 20–24/11 ở Trên Tầng Mây",
+  "breadcrumb": "Dịp lễ 20–24/11",
+  "description": "Dịp lễ 20–24/11/2026, Trên Tầng Mây ở Lộc Thành, gần Bảo Lộc tính giá như cuối tuần. Nhận nhóm, đoàn ở Bungalow, lều, nhà gỗ trên cây; săn mây 21–22/11. Xem giá và chọn đêm.",
+  "keywords": "homestay Bảo Lộc 20/11, giá homestay Bảo Lộc dịp lễ 20/11, du lịch 20/11 gần Sài Gòn, homestay đoàn Bảo Lộc, tri ân thầy cô, săn mây Bảo Lộc cuối tuần",
+  "banner": "Giá dịp lễ 20–24/11 tính như cuối tuần. Nhận nhóm, đoàn.",
+  "bannerLink": "Xem giá, chọn đêm",
+  "og": "og.jpg"
+}
