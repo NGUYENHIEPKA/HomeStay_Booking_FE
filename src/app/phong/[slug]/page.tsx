@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
-import { PHONG, formatGia } from "@/data/phong";
+import { formatGia } from "@/data/phong";
+import { getRoomTypesFromBE } from "@/lib/be-api";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SocialButtons from "@/components/SocialButtons";
@@ -10,13 +11,15 @@ import path from "path";
 
 export const instant = false;
 
-export function generateStaticParams() {
-  return PHONG.map((p) => ({ slug: p.slug }));
+export async function generateStaticParams() {
+  const rooms = await getRoomTypesFromBE();
+  return rooms.map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const phong = PHONG.find((p) => p.slug === slug);
+  const rooms = await getRoomTypesFromBE();
+  const phong = rooms.find((p) => p.slug === slug);
   if (!phong) return {};
   return {
     title: `${phong.ten} – Trên Tầng Mây`,
@@ -36,11 +39,12 @@ function getAnhList(slug: string): { f: string; max: number; maxh: number }[] {
 
 export default async function PhongPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const phong = PHONG.find((p) => p.slug === slug);
+  const rooms = await getRoomTypesFromBE();
+  const phong = rooms.find((p) => p.slug === slug);
   if (!phong) notFound();
 
   const anhList = getAnhList(slug);
-  const otherPhong = PHONG.filter((p) => p.slug !== slug);
+  const otherPhong = rooms.filter((p) => p.slug !== slug);
 
   return (
     <div className="wap_main">

@@ -2,8 +2,13 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SocialButtons from "@/components/SocialButtons";
 import Scripts from "@/components/Scripts";
+import { formatGia } from "@/data/phong";
+import { getRoomTypesFromBE } from "@/lib/be-api";
 
-export default function Home() {
+export const instant = false;
+
+export default async function Home() {
+  const rooms = await getRoomTypesFromBE();
   return (
     <div className="wap_main">
       <Header />
@@ -60,119 +65,41 @@ export default function Home() {
             <h2>Năm loại phòng, giá tính theo người</h2>
             <p className="tc-lead">Giá đã gồm cả combo ăn uống. Đêm thứ 7 và đêm ngày lễ tính giá cuối tuần; đêm Chủ nhật tính giá ngày thường.</p>
             <div className="tc-rooms">
-
-              {/* Phòng view 3 mặt kính */}
-              <div className="tc-room">
-                <a className="tc-room-pic" href="/phong/view-3-mat-kinh">
-                  <img src="https://trentangmay.com/assets/trang-chu/view-3-mat-kinh.webp" alt="Phòng view 3 mặt kính" />
-                </a>
-                <div className="tc-room-body">
-                  <h3><a className="tc-room-name" href="/phong/view-3-mat-kinh">Phòng view 3 mặt kính</a></h3>
-                  <p className="tc-room-sub">Giường sát kính, mở rèm là ngắm mây · WC bên ngoài phòng</p>
-                  <table>
-                    <thead>
-                      <tr><th></th><th>Đêm CN – T6</th><th>Đêm T7, lễ</th></tr>
-                    </thead>
-                    <tbody>
-                      <tr><th>Mỗi người</th><td>800.000đ</td><td>900.000đ</td></tr>
-                    </tbody>
-                  </table>
-                  <p className="tc-room-unit">Giá mỗi người, một đêm, đã gồm combo. Chỉ lưu trú (không combo): 900.000đ/phòng.</p>
-                  <a className="tc-room-more" href="/phong/view-3-mat-kinh">Xem toàn bộ ảnh phòng →</a>
-                  <a className="tc-btn tc-btn-dark" href="/dat-phong?phong=view-3-mat-kinh">Đặt phòng này</a>
-                </div>
-              </div>
-
-              {/* Nhà gỗ trên cây */}
-              <div className="tc-room">
-                <a className="tc-room-pic" href="/phong/nha-go-tren-cay">
-                  <img src="/trang-chu-img/nha-go-tren-cay.webp" alt="Nhà gỗ trên cây" />
-                </a>
-                <div className="tc-room-body">
-                  <h3><a className="tc-room-name" href="/phong/nha-go-tren-cay">Nhà gỗ trên cây</a></h3>
-                  <p className="tc-room-sub">Nhà gỗ dựng trên cây, riêng tư, mát · WC bên ngoài</p>
-                  <table>
-                    <thead>
-                      <tr><th></th><th>Đêm CN – T6</th><th>Đêm T7, lễ</th></tr>
-                    </thead>
-                    <tbody>
-                      <tr><th>Mỗi người</th><td>700.000đ</td><td>800.000đ</td></tr>
-                    </tbody>
-                  </table>
-                  <p className="tc-room-unit">Giá mỗi người, một đêm, đã gồm combo. Chỉ lưu trú (không combo): 800.000đ/căn.</p>
-                  <a className="tc-room-more" href="/phong/nha-go-tren-cay">Xem toàn bộ ảnh phòng →</a>
-                  <a className="tc-btn tc-btn-dark" href="/dat-phong?phong=nha-go-tren-cay">Đặt phòng này</a>
-                </div>
-              </div>
-
-              {/* Nhà gỗ */}
-              <div className="tc-room">
-                <a className="tc-room-pic" href="/phong/nha-go">
-                  <img src="/trang-chu-img/nha-go-chu-a.webp" alt="Nhà gỗ" />
-                </a>
-                <div className="tc-room-body">
-                  <h3><a className="tc-room-name" href="/phong/nha-go">Nhà gỗ</a></h3>
-                  <p className="tc-room-sub">Nhà gỗ chữ A, ban công 2 ghế nhìn ra đồi · WC bên ngoài</p>
-                  <table>
-                    <thead>
-                      <tr><th></th><th>Đêm CN – T6</th><th>Đêm T7, lễ</th></tr>
-                    </thead>
-                    <tbody>
-                      <tr><th>Mỗi người</th><td>700.000đ</td><td>800.000đ</td></tr>
-                    </tbody>
-                  </table>
-                  <p className="tc-room-unit">Giá mỗi người, một đêm, đã gồm combo. Chỉ lưu trú (không combo): 800.000đ/căn.</p>
-                  <a className="tc-room-more" href="/phong/nha-go">Xem toàn bộ ảnh phòng →</a>
-                  <a className="tc-btn tc-btn-dark" href="/dat-phong?phong=nha-go">Đặt phòng này</a>
-                </div>
-              </div>
-
-              {/* Phòng đơn */}
-              <div className="tc-room">
-                <a className="tc-room-pic" href="/phong/phong-don">
-                  <img src="/trang-chu-img/phong-don.webp" alt="Phòng đơn" />
-                </a>
-                <div className="tc-room-body">
-                  <h3><a className="tc-room-name" href="/phong/phong-don">Phòng đơn</a></h3>
-                  <p className="tc-room-sub">2 ban công, WC riêng, máy lạnh, rất riêng tư</p>
-                  <table>
-                    <thead>
-                      <tr><th></th><th>Đêm CN – T6</th><th>Đêm T7, lễ</th></tr>
-                    </thead>
-                    <tbody>
-                      <tr><th>Mỗi người</th><td>900.000đ</td><td>1.000.000đ</td></tr>
-                    </tbody>
-                  </table>
-                  <p className="tc-room-unit">Giá mỗi người, một đêm, đã gồm combo. Chỉ lưu trú (không combo): 1.000.000đ/căn.</p>
-                  <a className="tc-room-more" href="/phong/phong-don">Xem toàn bộ ảnh phòng →</a>
-                  <a className="tc-btn tc-btn-dark" href="/dat-phong?phong=phong-don">Đặt phòng này</a>
-                </div>
-              </div>
-
-              {/* Bungalow */}
-              <div className="tc-room">
-                <a className="tc-room-pic" href="/phong/bungalow">
-                  <img src="/trang-chu-img/bungalow.webp" alt="Bungalow nguyên căn" />
-                </a>
-                <div className="tc-room-body">
-                  <h3><a className="tc-room-name" href="/phong/bungalow">Bungalow nguyên căn</a></h3>
-                  <p className="tc-room-sub">2–8 người · 2 phòng ngủ, 1 WC, 1 nhà tắm, máy lạnh · cứ 4 người tặng 1 lẩu gà hoặc lẩu Thái</p>
-                  <table>
-                    <thead>
-                      <tr><th></th><th>Đêm CN – T6</th><th>Đêm T7, lễ</th></tr>
-                    </thead>
-                    <tbody>
-                      <tr><th>2–3 người</th><td>900.000đ</td><td>1.000.000đ</td></tr>
-                      <tr><th>4–5 người</th><td>800.000đ</td><td>900.000đ</td></tr>
-                      <tr><th>6 người trở lên</th><td>700.000đ</td><td>800.000đ</td></tr>
-                    </tbody>
-                  </table>
-                  <p className="tc-room-unit">Giá mỗi người, một đêm, đã gồm combo. Chỉ lưu trú (không combo): 1.500.000đ/căn.</p>
-                  <a className="tc-room-more" href="/phong/bungalow">Xem toàn bộ ảnh phòng →</a>
-                  <a className="tc-btn tc-btn-dark" href="/dat-phong?phong=bungalow">Đặt phòng này</a>
-                </div>
-              </div>
-
+              {rooms.length === 0 ? (
+                <p className="tc-lead">
+                  Hiện chưa tải được danh sách phòng từ hệ thống. Vui lòng thử lại sau hoặc nhắn Zalo{' '}
+                  <a href="https://zalo.me/0862666551" target="_blank" rel="noopener noreferrer">0862 666 551</a>.
+                </p>
+              ) : (
+                rooms.map((r) => (
+                  <div className="tc-room" key={r.slug}>
+                    <a className="tc-room-pic" href={`/phong/${r.slug}`}>
+                      <img src={r.img} alt={r.alt || r.ten} />
+                    </a>
+                    <div className="tc-room-body">
+                      <h3><a className="tc-room-name" href={`/phong/${r.slug}`}>{r.ten}</a></h3>
+                      <p className="tc-room-sub">{r.phu}</p>
+                      <table>
+                        <thead>
+                          <tr><th></th><th>Đêm CN – T6</th><th>Đêm T7, lễ</th></tr>
+                        </thead>
+                        <tbody>
+                          {r.rows.map((row, idx) => (
+                            <tr key={idx}>
+                              <th>{row.nhan}</th>
+                              <td>{formatGia(row.thuong)}</td>
+                              <td>{formatGia(row.cuoiTuan)}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                      <p className="tc-room-unit">Giá mỗi người, một đêm, đã gồm combo. Chỉ lưu trú (không combo): {r.luuTru}.</p>
+                      <a className="tc-room-more" href={`/phong/${r.slug}`}>Xem toàn bộ ảnh phòng →</a>
+                      <a className="tc-btn tc-btn-dark" href={`/dat-phong?phong=${r.slug}`}>Đặt phòng này</a>
+                    </div>
+                  </div>
+                ))
+              )}
             </div>
           </div>
         </section>
