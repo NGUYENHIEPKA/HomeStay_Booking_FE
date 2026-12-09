@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import SocialButtons from "@/components/SocialButtons";
 import Scripts from "@/components/Scripts";
 import type { Metadata } from "next";
+import Script from "next/script";
 import fs from "fs";
 import path from "path";
 
@@ -41,10 +42,10 @@ export default function DatPhongPage() {
       {/* Load CSS riêng của trang đặt phòng */}
       <link rel="stylesheet" href="/booking/dat-phong.css" />
       <div className="wrap-main w-clear">
-        <div dangerouslySetInnerHTML={{ __html: content }} />
+        <div dangerouslySetInnerHTML={{ __html: content }} suppressHydrationWarning />
       </div>
-      {/* Load JS đặt phòng sau khi trang render */}
-      <script src="/booking/dat-phong.js" defer></script>
+      {/* Load JS đặt phòng sau khi trang hydrate */}
+      <Script src="/booking/dat-phong.js" strategy="afterInteractive" />
       <Footer /><SocialButtons /><Scripts />
     </div>
   );
